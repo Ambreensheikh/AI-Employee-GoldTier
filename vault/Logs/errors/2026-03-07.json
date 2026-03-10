@@ -1,0 +1,70 @@
+{
+  "date": "2026-03-07",
+  "entries": [
+    {
+      "timestamp": "2026-03-07T19:19:45Z",
+      "correlation_id": "12c514b7-10a7-4707-9f65-31c6bcf06097",
+      "actor": "facebook_watcher",
+      "action_type": "error",
+      "target": "facebook",
+      "error": "messages_session_login_required",
+      "details": {
+        "consecutive_errors": 0,
+        "dev_mode": false
+      },
+      "result": "failure"
+    },
+    {
+      "timestamp": "2026-03-07T19:19:46Z",
+      "correlation_id": "efa86d52-a111-4bf0-82a8-0763bd5920a8",
+      "actor": "instagram_watcher",
+      "action_type": "error",
+      "target": "instagram",
+      "error": "dms_session_login_required",
+      "details": {
+        "consecutive_errors": 0,
+        "dev_mode": false
+      },
+      "result": "failure"
+    },
+    {
+      "timestamp": "2026-03-07T19:21:14Z",
+      "correlation_id": "4a33ccb3-1e2e-4d8b-bd22-e2ec1598b71d",
+      "actor": "instagram_watcher",
+      "action_type": "error",
+      "target": "instagram",
+      "error": "dms_session_login_required",
+      "details": {
+        "consecutive_errors": 0,
+        "dev_mode": false
+      },
+      "result": "failure"
+    },
+    {
+      "timestamp": "2026-03-07T19:22:13Z",
+      "correlation_id": "2c18755a-5528-432e-b5bc-864439b74820",
+      "actor": "facebook_watcher",
+      "action_type": "error",
+      "target": "facebook",
+      "error": "messages_session_login_required",
+      "details": {
+        "consecutive_errors": 0,
+        "dev_mode": false
+      },
+      "result": "failure"
+    },
+    {
+      "timestamp": "2026-03-07T19:22:41Z",
+      "correlation_id": "d16c9f94-ab04-48a8-bc22-2735f48804d5",
+      "actor": "instagram_watcher",
+      "action_type": "error",
+      "target": "instagram",
+      "error": "dms_session_login_required",
+      "details": {
+        "consecutive_errors": 0,
+        "dev_mode": false
+      },
+      "result": "failure"
+    }
+  ]
+}
